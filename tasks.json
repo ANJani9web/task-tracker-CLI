@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "id": 2,
+      "description": "Buy Milk",
+      "status": "done",
+      "createdAt": "29 March 2026 at 04:49:38 pm",
+      "updatedAt": "29 March 2026 at 04:59:56 pm"
+    },
+    {
+      "id": 3,
+      "description": "Buy fruits",
+      "status": "todo",
+      "createdAt": "29 March 2026 at 05:22:01 pm",
+      "updatedAt": "29 March 2026 at 05:22:01 pm"
+    }
+  ]
+}

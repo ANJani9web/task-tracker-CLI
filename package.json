@@ -1,0 +1,22 @@
+{
+  "name": "task-tracker",
+  "version": "1.0.0",
+  "description": "A project used to track and manage your tasks using command line interface(CLI).",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "keywords": [
+    "task",
+    "todo",
+    "cli",
+    "nodejs"
+  ],
+  "author": "Anjani Kumar",
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "task-tracker": "./main.js"
+  }
+}

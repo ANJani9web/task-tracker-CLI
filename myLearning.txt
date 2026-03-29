@@ -1,0 +1,80 @@
+Q : What is argv?
+Ans :  
+
+Q : What is readline?
+Ans : 
+
+Q : When to use agrv and when to use readling ?
+Ans : 
+
+Q : What is fs ?
+Ans : 
+
+Q : Commands for create file, Read file, write/update file, check file ?
+Ans : 
+
+Q : Project structure
+Ans : 
+
+Q : What is factory funtion ?
+Ans : 
+
+Q : doubt in export default task and module.exports = task part 
+Ans : 
+
+Q : how to define enum and how to use it ?
+Ans : 
+
+Q : what is JSON.stringify and json.PARSE ?
+Ans : 
+
+Q : what is utf-8?
+Ans : 
+
+Q : why to handle the readFileSync 
+and how is this causing issue to parse part 
+and how do I fix it?
+Ans : 
+
+Q : why is maxid thing is required ?
+Ans : 
+
+Q : export function add(string description) 
+what is issue here in passing string in the function parameter?
+Ans : 
+
+Q : what is reduce function and how does it work ?
+Ans : 
+
+Q : is return type of function is written during function declaration?
+Ans : 
+
+Q : what is function syntax in js ?
+Ans : 
+
+Q : what is console.table() and what does it do?
+Ans : 
+
+Q : what does .filter() do in js ?
+Ans : 
+
+Q : what is === and difference between === and == ?
+Ans : 
+
+Q : what does json.parse() return ?
+Ans : 
+
+Q : what does keyword in package.json mean ?
+Ans : 
+
+Q : what does bin in package.json mean ?
+Ans : 
+
+Q : Should I push .vscode file to git ?
+Ans : 
+
+Q : Should I push .gitignore file to git ?
+Ans : 
+
+
+
